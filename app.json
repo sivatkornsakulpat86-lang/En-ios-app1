@@ -1,0 +1,3 @@
+{"expo":{"name":"Lexi","slug":"lexi","scheme":"lexi","version":"1.0.0","orientation":"default","userInterfaceStyle":"automatic",
+"ios":{"supportsTablet":true,"bundleIdentifier":"com.mylexi.app","infoPlist":{"ITSAppUsesNonExemptEncryption":false}},
+"plugins":["expo-router",["expo-sqlite",{"enableFTS":true}]]}}
